@@ -1,0 +1,20 @@
+	 	 	 	 WeCare BEAUTY PRODUCTS
+	 	 Kamalpokhari, Kathmandu | Phone No: 9761625564
+================================================================================
+
+Invoice Number: INV-6302
+Date: 2025-7-9
+Customer Name: aayan khanal
+Phone Number: 7895558
+
+--------------------------------------------------------------------------------
+Product         Brand           Qty   Free  Price      Amount    
+--------------------------------------------------------------------------------
+Vitamin C Serum Garnier         3     1     3000.0     9000.0    
+Shipping Cost:                                500
+--------------------------------------------------------------------------------
+Total Amount:                                 9500.0
+================================================================================
+
+Thank you for shopping with us!
+Buy 3 Get 1 Free on all products!
